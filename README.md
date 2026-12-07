@@ -36,6 +36,7 @@ See `defaults/main.yml`. Override at least the secrets:
 | `pulsar_relay_manage_valkey` | `true` | `false` if valkey comes from another role (e.g. `usegalaxy-eu.valkey`) |
 | `pulsar_relay_allowed_origins` | `["https://usegalaxy.eu"]` | |
 | `pulsar_relay_trusted_hosts` | `["*"]` | set to the public hostname |
+| `pulsar_relay_access_token_expire_minutes` | `10` | access token lifetime, 1 to 120 |
 
 | `pulsar_relay_users` | `[]` | relay accounts to create, see below |
 | `pulsar_relay_users_default_permissions` | `[read, write]` | for entries without `permissions` |
